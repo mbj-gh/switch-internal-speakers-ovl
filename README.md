@@ -18,6 +18,6 @@ Some monitors don't have speakers; it's a quick overlay lets you toggle internal
 > **Note:** Unchecking force internal speakers in handheld mode will disable speakers so that's neat
 
 ## Credits
-* Based on [switch_internal_speakers_nro](https://github.com) by **paulocode**
-* Built with [libtesla](https://github.com) by **WerWolv**
+* Based on [switch_internal_speakers_nro](https://github.com/paulocode/switch_internal_speakers_nro) by **paulocode**
+* Built with [libtesla](https://github.com/WerWolv/libtesla) by **WerWolv**
 * vibecoded
