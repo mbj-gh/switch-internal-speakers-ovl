@@ -1,0 +1,31 @@
+name: Build overlay
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: devkitpro/devkita64:latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Clone libtesla
+        run: |
+          mkdir -p libs
+          git clone --depth 1 https://github.com/WerWolv/libtesla.git libs/libtesla
+
+      - name: Build overlay
+        run: make
+
+      - name: Upload overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: switch-internal-speakers
+          path: "*.ovl"
+          if-no-files-found: error

@@ -35,7 +35,7 @@ public:
                 m_isSpeaker = true;
             } else {
                 // Switch back to HDMI/TV output when docked
-                audctlSetDefaultTarget(AudioTarget_Hdmi, 0, 0);
+                audctlSetDefaultTarget(AudioTarget_Tv, 0, 0);
                 m_isSpeaker = false;
             }
         });

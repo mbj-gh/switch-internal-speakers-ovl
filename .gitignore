@@ -1,0 +1,6 @@
+libs/
+build/
+*.elf
+*.nacp
+*.nro
+*.ovl
